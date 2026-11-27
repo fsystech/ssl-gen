@@ -24,7 +24,7 @@
 */
 #endregion
 //10:13 PM 9/12/2018
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     public class CFConfig: ICFConfig {
         public string CF_API { get; set; }
         public string CF_URI { get; set; }

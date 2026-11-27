@@ -26,10 +26,10 @@
 // 10:51 AM 5/21/2022
 // Rajib Chy
 using System;
-using Sow.Framework;
+using FSys.Framework;
 using System.Threading;
-using Sow.Framework.Security.LetsEncrypt;
-namespace Sow.WCartGen {
+using FSys.Framework.Security.LetsEncrypt;
+namespace FSys.WCartGen {
     internal interface ICartGenerator : IDisposable {
         bool IsExited { get; }
         bool Start( );

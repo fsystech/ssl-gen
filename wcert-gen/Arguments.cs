@@ -26,8 +26,8 @@
 // 10:38 AM 5/21/2022
 // Rajib Chy
 using System;
-using Sow.Framework;
-namespace Sow.WCartGen {
+using FSys.Framework;
+namespace FSys.WCartGen {
     public class Arguments {
         public string Email { get; set; }
         public string Web { get; set; }

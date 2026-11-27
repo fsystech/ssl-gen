@@ -28,7 +28,7 @@
 using System;
 using System.Security.Principal;
 using Microsoft.Win32.TaskScheduler;
-namespace Sow.Framework.Security {
+namespace FSys.Framework.Security {
     public class TaskSchedule {
         public static void Create( IScheduleSettings settings, ILogger logger ) {
             try {

@@ -24,7 +24,7 @@
 */
 #endregion
 
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     interface IPublicIPProvider {
         bool exit { get; set; }
         string GetIp();

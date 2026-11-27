@@ -23,7 +23,7 @@
 * SOFTWARE.
 */
 #endregion
-namespace Sow.Framework.Security.LetsEncrypt {
+namespace FSys.Framework.Security.LetsEncrypt {
     using Certes;
     using Certes.Acme;
     interface IAcmeCtx {

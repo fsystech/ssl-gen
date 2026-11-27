@@ -24,7 +24,7 @@
 */
 #endregion
 //3:19 AM 9/14/2018 Rajib
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     public enum CFRecordType {
         A = 1,
         AAA = 2,

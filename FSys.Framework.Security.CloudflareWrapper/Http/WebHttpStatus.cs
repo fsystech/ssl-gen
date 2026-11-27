@@ -24,7 +24,7 @@
 */
 #endregion
 //2:12 PM 9/13/2018 Rajib
-namespace Sow.Framework.Security.CloudflareWrapper.Http {
+namespace FSys.Framework.Security.CloudflareWrapper.Http {
     enum WebHttpStatus {
         SUCCESS = 1,
         ERROR = 2,

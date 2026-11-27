@@ -28,7 +28,7 @@ using System;
 using System.IO;
 using System.Text;
 using Newtonsoft.Json;
-namespace Sow.Framework.Security.LetsEncrypt;
+namespace FSys.Framework.Security.LetsEncrypt;
 sealed class Util {
     public static readonly JsonSerializerSettings jsonSettings = new JsonSerializerSettings {
         NullValueHandling = NullValueHandling.Ignore,

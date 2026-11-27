@@ -25,7 +25,7 @@
 #endregion
 // 8:18 PM 9/13/2018 Rajib
 // Rajib Chy
-namespace Sow.Framework.Security.CloudflareWrapper.Http {
+namespace FSys.Framework.Security.CloudflareWrapper.Http {
     using System;
     using System.Collections.Generic;
     using System.Threading.Tasks;

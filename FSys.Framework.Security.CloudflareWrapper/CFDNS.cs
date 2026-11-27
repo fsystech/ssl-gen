@@ -24,12 +24,12 @@
 */
 #endregion
 //3:16 AM 9/14/2018 Rajib
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     using System;
     using Newtonsoft.Json;
     using System.Threading.Tasks;
     using System.Collections.Generic;
-    using Sow.Framework.Security.CloudflareWrapper.Http;
+    using FSys.Framework.Security.CloudflareWrapper.Http;
 
     public class CFDNS : ICFDNS {
         ILogger _logger { get; set; }

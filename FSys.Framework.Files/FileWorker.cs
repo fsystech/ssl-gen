@@ -29,7 +29,7 @@ using System;
 using System.IO;
 using System.Text;
 using System.Runtime.Serialization.Formatters.Binary;
-namespace Sow.Framework.Files {
+namespace FSys.Framework.Files {
     public class FileWorker {
         public FileWorker( ) { }
         public static void CreateDirectory( string dir ) {

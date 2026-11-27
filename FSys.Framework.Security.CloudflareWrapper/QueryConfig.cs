@@ -24,7 +24,7 @@
 */
 #endregion
 //2:55 AM 9/14/2018 Rajib
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     public class QueryConfig: IQueryConfig {
         public string DOMAIN_NAME { get; set; }
         public CFRecordType RECORD_TYPE { get; set; }

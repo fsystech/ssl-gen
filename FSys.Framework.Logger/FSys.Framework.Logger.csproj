@@ -3,11 +3,11 @@
     <Version>1.0.1</Version>
     <Platforms>x64</Platforms>
     <Authors>Rajib Chy</Authors>
-    <Company>Safe Online World Ltd.</Company>
-    <Description>Sow File Wrapper</Description>
+    <Company>FSys Tech Ltd.</Company>
+    <Description>Sow application logging helper</Description>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <TargetFramework>net8.0</TargetFramework>
     <OutputType>library</OutputType>
-    <AssemblyName>Sow.Framework.Files</AssemblyName>
+    <AssemblyName>FSys.Framework.Logger</AssemblyName>
   </PropertyGroup>
 </Project>

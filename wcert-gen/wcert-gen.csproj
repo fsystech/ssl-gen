@@ -8,7 +8,7 @@
     <AssemblyName>ssl-gen</AssemblyName>
     <Version>1.0.1</Version>
     <Authors>Rajib Chy</Authors>
-    <Company>Safe Online World Ltd.</Company>
+    <Company>FSys Tech Ltd.</Company>
     <Description>Lets encrypt ssl wrapper</Description>
     <Platforms>x64</Platforms>
   </PropertyGroup>
@@ -29,12 +29,12 @@
     <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="6.0.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Sow.Framework.Files\Sow.Framework.Files.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Logger\Sow.Framework.Logger.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Security.LetsEncrypt\Sow.Framework.Security.LetsEncrypt.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Security.CloudflareWrapper\Sow.Framework.Security.CloudflareWrapper.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Security.IISWrapper\Sow.Framework.Security.IISWrapper.csproj" />
-    <ProjectReference Include="..\Sow.Framework\Sow.Framework.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Files\FSys.Framework.Files.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Logger\FSys.Framework.Logger.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Security.LetsEncrypt\FSys.Framework.Security.LetsEncrypt.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Security.CloudflareWrapper\FSys.Framework.Security.CloudflareWrapper.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Security.IISWrapper\FSys.Framework.Security.IISWrapper.csproj" />
+    <ProjectReference Include="..\FSys.Framework\FSys.Framework.csproj" />
   </ItemGroup>
   <ItemGroup>
     <None Update="config.json">
@@ -43,7 +43,7 @@
     <None Update="env.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
-    <None Update="sow.config.json">
+    <None Update="FSys.config.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
   </ItemGroup>

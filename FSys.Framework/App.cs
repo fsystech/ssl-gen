@@ -29,7 +29,7 @@ using System;
 using System.IO;
 using System.Reflection;
 using System.Diagnostics;
-namespace Sow.Framework {
+namespace FSys.Framework {
     public static class App {
         private static string _dir;
         private static string _name;

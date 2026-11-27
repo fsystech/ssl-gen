@@ -26,7 +26,7 @@
 // 6:46 PM 9/14/2018
 // Rajib Chy
 using System.Security.Cryptography.X509Certificates;
-namespace Sow.Framework.Security.LetsEncrypt {
+namespace FSys.Framework.Security.LetsEncrypt {
     public class Certificate : ICertificate {
         public string cert_dir { get; set; }
         public string cert_path { get; set; }

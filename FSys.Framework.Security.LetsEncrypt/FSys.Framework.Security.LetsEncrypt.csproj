@@ -3,12 +3,12 @@
     <Version>1.0.1</Version>
     <Platforms>x64</Platforms>
     <Authors>Rajib Chy</Authors>
-    <Company>Safe Online World Ltd.</Company>
+    <Company>FSys Tech Ltd.</Company>
     <Description>Sow LetsEncrypt Wrapper</Description>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <TargetFramework>net8.0</TargetFramework>
     <OutputType>library</OutputType>
-    <AssemblyName>Sow.Framework.Security.LetsEncrypt</AssemblyName>
+    <AssemblyName>FSys.Framework.Security.LetsEncrypt</AssemblyName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
     <Optimize>false</Optimize>
@@ -17,10 +17,10 @@
     <PackageReference Include="Certes" Version="3.0.4" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Sow.Framework.Files\Sow.Framework.Files.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Logger\Sow.Framework.Logger.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Security.CloudflareWrapper\Sow.Framework.Security.CloudflareWrapper.csproj" />
-    <ProjectReference Include="..\Sow.Framework.Security.IISWrapper\Sow.Framework.Security.IISWrapper.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Files\FSys.Framework.Files.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Logger\FSys.Framework.Logger.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Security.CloudflareWrapper\FSys.Framework.Security.CloudflareWrapper.csproj" />
+    <ProjectReference Include="..\FSys.Framework.Security.IISWrapper\FSys.Framework.Security.IISWrapper.csproj" />
   </ItemGroup>
 
 </Project>

@@ -5,19 +5,19 @@ VisualStudioVersion = 17.2.32505.173
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "wcert-gen", "wcert-gen\wcert-gen.csproj", "{2C3BCF4B-CB82-498E-A610-E562F0126B92}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework.Files", "Sow.Framework.Files\Sow.Framework.Files.csproj", "{CA2742B8-FF9D-46FB-AA97-C9E42107A8CA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework.Files", "FSys.Framework.Files\FSys.Framework.Files.csproj", "{CA2742B8-FF9D-46FB-AA97-C9E42107A8CA}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework.Logger", "Sow.Framework.Logger\Sow.Framework.Logger.csproj", "{7B6F0771-2991-43C9-B42C-0AEB40EA4F08}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework.Logger", "FSys.Framework.Logger\FSys.Framework.Logger.csproj", "{7B6F0771-2991-43C9-B42C-0AEB40EA4F08}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework.Security.CloudflareWrapper", "Sow.Framework.Security.CloudflareWrapper\Sow.Framework.Security.CloudflareWrapper.csproj", "{3EE96D4A-57D8-4A85-9A0C-21F921D76EFC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework.Security.CloudflareWrapper", "FSys.Framework.Security.CloudflareWrapper\FSys.Framework.Security.CloudflareWrapper.csproj", "{3EE96D4A-57D8-4A85-9A0C-21F921D76EFC}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework.Security.IISWrapper", "Sow.Framework.Security.IISWrapper\Sow.Framework.Security.IISWrapper.csproj", "{6B88BBB6-82C0-4C98-BC93-99714D304BD6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework.Security.IISWrapper", "FSys.Framework.Security.IISWrapper\FSys.Framework.Security.IISWrapper.csproj", "{6B88BBB6-82C0-4C98-BC93-99714D304BD6}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework.Security.LetsEncrypt", "Sow.Framework.Security.LetsEncrypt\Sow.Framework.Security.LetsEncrypt.csproj", "{535400E5-7586-4990-B765-6467D62E07C4}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework.Security.LetsEncrypt", "FSys.Framework.Security.LetsEncrypt\FSys.Framework.Security.LetsEncrypt.csproj", "{535400E5-7586-4990-B765-6467D62E07C4}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework.Security.TaskScheduler", "Sow.Framework.Security.TaskScheduler\Sow.Framework.Security.TaskScheduler.csproj", "{E2481C6D-9327-4245-B18E-FFA366EF6ED8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework.Security.TaskScheduler", "FSys.Framework.Security.TaskScheduler\FSys.Framework.Security.TaskScheduler.csproj", "{E2481C6D-9327-4245-B18E-FFA366EF6ED8}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sow.Framework", "Sow.Framework\Sow.Framework.csproj", "{0A2B53F4-B901-4D95-9095-95DD65B81FE2}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FSys.Framework", "FSys.Framework\FSys.Framework.csproj", "{0A2B53F4-B901-4D95-9095-95DD65B81FE2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

@@ -26,7 +26,7 @@
 //12:47 AM 9/20/2018
 // Rajib Chy
 using System;
-namespace Sow.Framework.Security {
+namespace FSys.Framework.Security {
 	public interface IScheduleSettings {
 		string TaskName { get; set; }
 		DateTime TriggerDateTime { get; set; }

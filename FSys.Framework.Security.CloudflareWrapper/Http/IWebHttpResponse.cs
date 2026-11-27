@@ -25,7 +25,7 @@
 #endregion
 // 8:18 PM 9/13/2018
 // Rajib Chy
-namespace Sow.Framework.Security.CloudflareWrapper.Http {
+namespace FSys.Framework.Security.CloudflareWrapper.Http {
     interface IWebHttpResponse {
         WebHttpStatus status { get; set; }
         string errorDescription { get; set; }

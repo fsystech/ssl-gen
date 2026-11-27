@@ -26,7 +26,7 @@
 // 4:13 PM 6/17/2021
 // Rajib Chy
 using System.Collections.Generic;
-namespace Sow.Framework;
+namespace FSys.Framework;
 public static class DictionaryExt {
     public static TValue TryGetValue<TKey, TValue>(
         this Dictionary<TKey, TValue> self, TKey key

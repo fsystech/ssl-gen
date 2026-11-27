@@ -24,7 +24,7 @@
 */
 #endregion
 //7:45 PM 9/15/2018 Rajib
-namespace Sow.Framework.Security {
+namespace FSys.Framework.Security {
     public class IISWrapperSettings : IIISWrapperSettings {
         public string ZoneName { get; set; }
         public string SiteName { get; set; }

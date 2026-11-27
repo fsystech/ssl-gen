@@ -27,7 +27,7 @@
 // Rajib Chy
 using Certes;
 using System.Collections.Generic;
-namespace Sow.Framework.Security.LetsEncrypt;
+namespace FSys.Framework.Security.LetsEncrypt;
 public class WebAppSettings {
     public WebServerEnum WebServer { get; set; }
     public string CopyTo { get; set; }

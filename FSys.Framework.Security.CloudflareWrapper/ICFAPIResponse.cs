@@ -24,7 +24,7 @@
 */
 #endregion
 //2:40 AM 9/14/2018 Rajib
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     public interface ICFAPIResponse {
         object result { get; set; }
         bool success { get; set; }

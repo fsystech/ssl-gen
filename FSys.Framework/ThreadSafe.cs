@@ -29,7 +29,7 @@ using System;
 using System.Linq;
 using System.Threading;
 using System.Collections.Generic;
-namespace Sow.Framework;
+namespace FSys.Framework;
 public class ThreadSafe {
     public static Dictionary<string, string> ParseArgument( string[] args, int start = 0 ) {
         Dictionary<string, string> result = new Dictionary<string, string>( );

@@ -24,7 +24,7 @@
 */
 #endregion
 //2:55 AM 9/14/2018 Rajib
-namespace Sow.Framework.Security.CloudflareWrapper {
+namespace FSys.Framework.Security.CloudflareWrapper {
     using System;
     using Newtonsoft.Json;
     using System.Threading.Tasks;

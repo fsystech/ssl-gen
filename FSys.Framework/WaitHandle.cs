@@ -29,7 +29,7 @@ using System;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Collections.Generic;
-namespace Sow.Framework;
+namespace FSys.Framework;
     public static class MultiThreading {
         public static int GetMaxDegreeOfParallelism( int totalEnqueue, int reqPerThread = 5 ) {
             int maxDegreeOfParallelism = ( int )( totalEnqueue / reqPerThread );

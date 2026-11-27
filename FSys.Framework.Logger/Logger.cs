@@ -30,7 +30,7 @@ using System.IO;
 using System.Text;
 using System.Threading;
 using System.Runtime.CompilerServices;
-namespace Sow.Framework;
+namespace FSys.Framework;
 public class Logger : ILogger {
     bool _opening { get; set; }
     bool _isCach { get; set; }
