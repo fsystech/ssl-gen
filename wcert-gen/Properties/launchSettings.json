@@ -2,7 +2,11 @@
   "profiles": {
     "wcert-gen": {
       "commandName": "Project",
-      "commandLineArgs": "-e mssclang@outlook.com -w *.safeonline.world -fr Y -c sow"
+      "dcml_commandLineArgs": "-e ataur.rahman@doreen.com -w *.doreencapital.com -fr Y -c dorren",
+      "acsl_commandLineArgs": "-e it@acslbd.com -w *.acslbd.com -fr Y -c acsl",
+      "sow_commandLineArgs": "-e mssclang@outlook.com -w *.safeonline.world -fr Y -c sow",
+      "commandLineArgs": "-e fsystechltd@gmail.com -w *.fsys.tech -fr Y -c fsys",
+      "bcl_commandLineArgs": "-e basecapitalltd@gmail.com -w *.basecapitalltd.com -fr Y -c bcl"
     }
   }
 }
